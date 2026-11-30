@@ -423,4 +423,8 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/YashBarfa0603/leetcode-daily/tree/master/1267-count-servers-that-communicate) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/YashBarfa0603/leetcode-daily/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
