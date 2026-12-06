@@ -7,6 +7,7 @@
 | [0007-reverse-integer](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0202-happy-number) |
@@ -230,6 +231,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0032-longest-valid-parentheses) |
 | [0065-valid-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0065-valid-number) |
+| [0067-add-binary](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0067-add-binary) |
 | [0115-distinct-subsequences](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0115-distinct-subsequences) |
 | [0412-fizz-buzz](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0412-fizz-buzz) |
 | [0678-valid-parenthesis-string](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0678-valid-parenthesis-string) |
@@ -288,6 +290,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0412-fizz-buzz) |
 | [0867-transpose-matrix](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0867-transpose-matrix) |
@@ -307,6 +310,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0342-power-of-four) |
