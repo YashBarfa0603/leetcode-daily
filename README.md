@@ -202,6 +202,7 @@
 | [0680-valid-palindrome-ii](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0680-valid-palindrome-ii) |
 | [2540-minimum-common-value](https://github.com/YashBarfa0603/leetcode-daily/tree/master/2540-minimum-common-value) |
 | [3884-first-matching-character-from-both-ends](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -261,6 +262,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3983-subsequence-after-one-replacement) |
 ## Game Theory
 |  |
 | ------- |
