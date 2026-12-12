@@ -13,6 +13,7 @@
 | [0202-happy-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0268-missing-number) |
+| [0326-power-of-three](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0412-fizz-buzz) |
@@ -351,6 +352,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0326-power-of-three](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0509-fibonacci-number) |
 ## Memoization
