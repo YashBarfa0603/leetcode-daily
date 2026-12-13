@@ -95,6 +95,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0645-set-mismatch) |
+| [0832-flipping-an-image](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0832-flipping-an-image) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0867-transpose-matrix) |
 | [1267-count-servers-that-communicate](https://github.com/YashBarfa0603/leetcode-daily/tree/master/1267-count-servers-that-communicate) |
@@ -189,6 +190,7 @@
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0240-search-a-2d-matrix-ii) |
+| [0832-flipping-an-image](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0867-transpose-matrix) |
 | [1267-count-servers-that-communicate](https://github.com/YashBarfa0603/leetcode-daily/tree/master/1267-count-servers-that-communicate) |
 ## Two Pointers
@@ -204,6 +206,7 @@
 | [0202-happy-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0287-find-the-duplicate-number) |
 | [0680-valid-palindrome-ii](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0680-valid-palindrome-ii) |
+| [0832-flipping-an-image](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0832-flipping-an-image) |
 | [2540-minimum-common-value](https://github.com/YashBarfa0603/leetcode-daily/tree/master/2540-minimum-common-value) |
 | [3884-first-matching-character-from-both-ends](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3983-subsequence-after-one-replacement) |
@@ -304,6 +307,7 @@
 | [0067-add-binary](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0412-fizz-buzz) |
+| [0832-flipping-an-image](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/YashBarfa0603/leetcode-daily/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/YashBarfa0603/leetcode-daily/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -327,6 +331,7 @@
 | [0342-power-of-four](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0371-sum-of-two-integers) |
 | [0645-set-mismatch](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0645-set-mismatch) |
+| [0832-flipping-an-image](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0832-flipping-an-image) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Pigeonhole Principle
