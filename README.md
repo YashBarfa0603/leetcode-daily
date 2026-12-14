@@ -6,6 +6,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0009-palindrome-number) |
+| [0050-powx-n](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0069-sqrtx) |
@@ -358,6 +359,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0050-powx-n) |
 | [0326-power-of-three](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0509-fibonacci-number) |
