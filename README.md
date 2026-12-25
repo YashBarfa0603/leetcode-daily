@@ -14,6 +14,7 @@
 | [0202-happy-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0367-valid-perfect-square) |
@@ -474,4 +475,8 @@
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/YashBarfa0603/leetcode-daily/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1683-invalid-tweets](https://github.com/YashBarfa0603/leetcode-daily/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/YashBarfa0603/leetcode-daily/tree/master/1757-recyclable-and-low-fat-products) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
