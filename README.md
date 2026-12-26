@@ -135,6 +135,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3886-sum-of-sortable-integers) |
@@ -235,6 +236,7 @@
 | [3536-maximum-product-of-two-digits](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3536-maximum-product-of-two-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3886-sum-of-sortable-integers) |
 ## Quicksort
 |  |
@@ -303,6 +305,7 @@
 | [3120-count-the-number-of-special-characters-i](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3842-toggle-light-bulbs) |
 ## Minimax
 |  |
 | ------- |
@@ -325,6 +328,7 @@
 | [3360-stone-removal-game](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/YashBarfa0603/leetcode-daily/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
 |  |
 | ------- |
