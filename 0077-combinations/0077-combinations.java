@@ -2,7 +2,7 @@ class Solution {
     public List<List<Integer>> combine(int n, int k) {
         return fun(1, n, k, new ArrayList<>());
     }
-
+    // This is the standard backtracking approach
     static List<List<Integer>> fun(int start, int n, int k, ArrayList<Integer> p) {
 
         // base condition
