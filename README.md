@@ -493,5 +493,10 @@
 ## Backtracking
 |  |
 | ------- |
+| [0052-n-queens-ii](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0077-combinations) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
