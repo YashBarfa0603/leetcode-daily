@@ -499,4 +499,8 @@
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0052-n-queens-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/YashBarfa0603/leetcode-daily/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
