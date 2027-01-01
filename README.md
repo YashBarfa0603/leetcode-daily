@@ -66,6 +66,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0367-valid-perfect-square) |
 | [0410-split-array-largest-sum](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0410-split-array-largest-sum) |
@@ -512,4 +513,8 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0037-sudoku-solver) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/YashBarfa0603/leetcode-daily/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
